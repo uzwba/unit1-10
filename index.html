@@ -422,9 +422,64 @@
     ];
 
  
+    // REGULAR VERBS DATASET (50) — qavs ichida o‘tgan zamon shakli
+    const REGULAR_50 = [
+      ["look (looked)", "qaramoq"],
+      ["walk (walked)", "yurmoq"],
+      ["play (played)", "o‘ynamoq"],
+      ["like (liked)", "yoqtirmoq"],
+      ["love (loved)", "sevmoq"],
+      ["want (wanted)", "xohlamoq"],
+      ["need (needed)", "kerak bo‘lmoq"],
+      ["work (worked)", "ishlamoq"],
+      ["study (studied)", "o‘qimoq, dars qilmoq"],
+      ["learn (learned)", "o‘rganmoq"],
+      ["listen (listened)", "tinglamoq"],
+      ["talk (talked)", "suhbatlashmoq"],
+      ["cook (cooked)", "pishirmoq"],
+      ["clean (cleaned)", "tozalamoq"],
+      ["wash (washed)", "yuvmoq"],
+      ["open (opened)", "ochmoq"],
+      ["close (closed)", "yopmoq"],
+      ["start (started)", "boshlamoq"],
+      ["finish (finished)", "tugatmoq"],
+      ["stop (stopped)", "to‘xtamoq"],
+      ["help (helped)", "yordam bermoq"],
+      ["ask (asked)", "so‘ramoq"],
+      ["answer (answered)", "javob bermoq"],
+      ["call (called)", "qo‘ng‘iroq qilmoq"],
+      ["live (lived)", "yashamoq"],
+      ["stay (stayed)", "qolmoq"],
+      ["arrive (arrived)", "yetib kelmoq"],
+      ["travel (traveled)", "sayohat qilmoq"],
+      ["dance (danced)", "raqsga tushmoq"],
+      ["paint (painted)", "bo‘yamoq"],
+      ["laugh (laughed)", "kulmoq"],
+      ["cry (cried)", "yig‘lamoq"],
+      ["smile (smiled)", "tabassum qilmoq"],
+      ["wait (waited)", "kutmoq"],
+      ["use (used)", "foydalanmoq"],
+      ["try (tried)", "urinib ko‘rmoq"],
+      ["visit (visited)", "tashrif buyurmoq"],
+      ["invite (invited)", "taklif qilmoq"],
+      ["remember (remembered)", "eslamoq"],
+      ["decide (decided)", "qaror qilmoq"],
+      ["change (changed)", "o‘zgartirmoq"],
+      ["move (moved)", "ko‘chmoq"],
+      ["turn (turned)", "burilmoq"],
+      ["watch (watched)", "tomosha qilmoq"],
+      ["rain (rained)", "yomg‘ir yog‘moq"],
+      ["carry (carried)", "ko‘tarib yurmoq"],
+      ["enjoy (enjoyed)", "zavqlanmoq"],
+      ["jump (jumped)", "sakramoq"],
+      ["climb (climbed)", "ko‘tarilmoq"],
+      ["plan (planned)", "rejalashtirmoq"]
+    ];
+
     // OXFORD ELEMENTARY UNITS DATASET (1 - 10)
     const UNITS = {
       "verbs50": VERBS_50,
+      "regular50": REGULAR_50,
       "1": [["address","manzil"],["alphabet","alifbo"],["am","bo‘lmoq; “I” bilan ishlatiladi"],["and","va"],["are","bo‘lmoq; “you, we, they” bilan ishlatiladi"],["be","bo‘lmoq"],["business","biznes; ish"],["city","shahar"],["country","mamlakat"],["day","kun"],["fine","yaxshi"],["first name","ism"],["from","…dan"],["good morning","xayrli tong"],["goodbye","xayr"],["great","ajoyib; juda yaxshi"],["hello","salom"],["here","bu yerda"],["hi","salom"],["holiday","ta’til"],["hotel","mehmonxona"],["how","qanday"],["I","men"],["in","ichida; …da"],["introduce","tanishtirmoq"],["is","bo‘lmoq; “he, she, it” bilan ishlatiladi"],["last name","familiya"],["letter","harf; xat"],["map","xarita"],["meeting","uchrashuv; yig‘ilish"],["name","ism"],["no","yo‘q"],["number","raqam; son"],["on","ustida; …da"],["right","to‘g‘ri"],["phone number","telefon raqami"],["spell","harflab aytmoq; yozmoq"],["study","o‘qimoq; tahsil olmoq"],["thanks","rahmat"],["that","u; ana u"],["too","ham"],["what","nima; qanday"],["where","qayerda; qayerga"],["yes","ha"],["you","sen; siz"],["your","sening; sizning"],["one","bir"],["two","ikki"],["three","uch"],["four","to‘rt"],["five","besh"],["six","olti"],["seven","yetti"],["eight","sakkiz"],["nine","to‘qqiz"],["ten","o‘n"],["Australia","Avstraliya"],["Brazil","Braziliya"],["China","Xitoy"],["Indonesia","Indoneziya"],["Japan","Yaponiya"],["Russia","Rossiya"],["Spain","Ispaniya"],["Turkey","Turkiya"],["the UK","Birlashgan Qirollik"],["the USA","Amerika Qo‘shma Shtatlari"]],
       "2": [["a, an","bir; noaniq artikl"],["about","haqida"],["airport","aeroport"],["apple","olma"],["Argentina","Argentina"],["bag","sumka"],["book","kitob"],["building","bino"],["bus","avtobus"],["chef","oshpaz"],["class","sinf; dars"],["company","kompaniya; firma"],["doctor","shifokor"],["email","elektron xat; elektron pochta"],["engineer","muhandis"],["English","ingliz tili; inglizcha"],["friend","do‘st"],["garden","bog‘"],["guy","yigit; kishi"],["hospital","shifoxona"],["Italian","italyan; italyancha"],["Italy","Italiya"],["job","ish; kasb"],["key","kalit"],["language school","til maktabi"],["laptop","noutbuk"],["letter","xat"],["Mexico","Meksika"],["museum","muzey"],["near","yaqin; yaqinida"],["next to","yonida"],["nice","yaxshi; yoqimli; chiroyli"],["notepad","bloknot; qayd daftari"],["nurse","hamshira"],["object","buyum; narsa"],["o’clock","soat"],["office","ofis; ishxona"],["pen","ruchka"],["phone","telefon"],["photo","fotosurat; surat"],["restaurant","restoran"],["river","daryo"],["road","yo‘l"],["Romania","Ruminiya"],["school","maktab"],["shop assistant","do‘kon sotuvchisi"],["sister","opa; singil"],["square","maydon"],["station","bekat; stansiya"],["street","ko‘cha"],["student","talaba; o‘quvchi"],["tablet","planshet"],["taxi driver","taksi haydovchisi"],["teacher","o‘qituvchi"],["Thailand","Tailand"],["there","u yerda"],["these","bular"],["this","bu"],["those","anavilar; ana ular"],["time","vaqt; soat"],["train","poyezd"],["umbrella","soyabon"],["university","universitet"],["waiter","ofitsiant"],["wallet","hamyon"],["week","hafta"],["who","kim"],["eleven","o‘n bir"],["twelve","o‘n ikki"],["thirteen","o‘n uch"],["fourteen","o‘n to‘rt"],["fifteen","o‘n besh"],["sixteen","o‘n olti"],["seventeen","o‘n yetti"],["eighteen","o‘n sakkiz"],["nineteen","o‘n to‘qqiz"],["twenty","yigirma"],["twenty-one","yigirma bir"],["twenty-two","yigirma ikki"],["thirty","o‘ttiz"],["forty","qirq"],["fifty","ellik"],["sixty","oltmish"],["seventy","yetmish"],["eighty","sakson"],["ninety","to‘qson"],["a hundred","yuz"]],
       "3": [["a.m.","ertalab; tushgacha bo‘lgan vaqt"],["artist","rassom; san’atkor"],["bad","yomon"],["bank account","bank hisobi"],["beautiful","chiroyli"],["bedroom","yotoqxona"],["best friend","eng yaqin do‘st"],["bicycle","velosiped"],["big","katta"],["boy","o‘g‘il bola"],["brother","aka; uka"],["but","lekin; ammo"],["called","deb ataladigan; ismli"],["car","mashina; avtomobil"],["cat","mushuk"],["centre","markaz"],["cheap","arzon"],["child","bola"],["children","bolalar"],["clever","aqlli"],["coffee","qahva"],["cold","sovuq"],["conference","konferensiya; anjuman"],["daughter","qiz farzand"],["dog","it"],["expensive","qimmat"],["family","oila"],["father","ota"],["film","film"],["flat","kvartira"],["for me","men uchun"],["friendly","do‘stona; xushmuomala"],["funny","kulgili"],["girl","qiz bola"],["good","yaxshi"],["grandfather","bobo"],["grandmother","buvi"],["grandparents","bobo va buvi"],["happy","xursand; baxtli"],["hard","qiyin"],["hot","issiq"],["house","uy"],["husband","er"],["interesting","qiziqarli"],["lovely","yoqimli; juda yaxshi"],["man","erkak"],["married","turmush qurgan"],["men","erkaklar"],["message","xabar"],["mobile phone","mobil telefon"],["mother","ona"],["musician","musiqachi"],["neighbour","qo‘shni"],["new","yangi"],["New Zealand","Yangi Zelandiya"],["of course","albatta"],["old","eski; qari"],["old (age)","yoshda"],["p.m.","tushdan keyin; kechki vaqt"],["painting","rasm; kartina"],["parents","ota-ona"],["people","odamlar"],["person","odam; kishi"],["pet","uy hayvoni"],["place","joy"],["please","iltimos"],["poor","kambag‘al"],["possession","mol-mulk; egalikdagi narsa"],["project","loyiha"],["rich","boy"],["room","xona"],["sad","xafa; g‘amgin"],["sea","dengiz"],["seat","o‘rindiq; joy"],["shop","do‘kon"],["sister","opa; singil"],["small","kichik"],["son","o‘g‘il farzand"],["song","qo‘shiq"],["sorry","uzr; afsus"],["TV","televizor"],["toilet","hojatxona"],["village","qishloq"],["wife","xotin; rafiqa"],["woman","ayol"],["women","ayollar"],["world","dunyo"],["young","yosh"]],
@@ -525,6 +580,17 @@
       vBtn.onclick = () => selectUnit('verbs50');
       container.appendChild(vBtn);
 
+      // Regular Verbs button
+      const rBtn = document.createElement('button');
+      rBtn.className = `px-3.5 py-1.5 rounded-xl font-semibold text-xs whitespace-nowrap transition border ${
+        currentUnitKey === 'regular50'
+          ? 'bg-sky-500 text-white border-sky-500 shadow-sm'
+          : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-600 hover:bg-slate-200 dark:hover:bg-slate-600'
+      }`;
+      rBtn.innerHTML = `<i class="fa-solid fa-clock-rotate-left text-emerald-400 mr-1"></i> Regular Verbs (${REGULAR_50.length})`;
+      rBtn.onclick = () => selectUnit('regular50');
+      container.appendChild(rBtn);
+
       // All Oxford option
       const allBtn = document.createElement('button');
       allBtn.className = `px-3.5 py-1.5 rounded-xl font-semibold text-xs whitespace-nowrap transition border ${
@@ -558,6 +624,8 @@
         for (let k = 1; k <= 10; k++) {
           UNITS[String(k)].forEach(p => activeWords.push({ en: p[0], uz: p[1], unit: String(k) }));
         }
+      } else if (key === 'regular50') {
+        activeWords = REGULAR_50.map(p => ({ en: p[0], uz: p[1], unit: 'Regular Verbs' }));
       } else if (key === 'verbs50') {
         activeWords = VERBS_50.map(p => ({ en: p[0], uz: p[1], unit: '50 Fe\'l' }));
       } else {
@@ -626,6 +694,7 @@
 
       let title = "50 Fe'l";
       if (currentUnitKey === 'all') title = `Unit ${w.unit}`;
+      else if (currentUnitKey === 'regular50') title = 'Regular Verbs';
       else if (currentUnitKey !== 'verbs50') title = `Unit ${currentUnitKey}`;
       document.getElementById('unitTitleFlash').textContent = title;
 
